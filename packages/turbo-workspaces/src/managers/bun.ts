@@ -275,6 +275,10 @@ async function convertLock(args: ConvertArgs): Promise<void> {
       removeLockFile({ project, options });
       break;
     }
+    case "utoo": {
+      removeLockFile({ project, options });
+      break;
+    }
   }
 }
 
